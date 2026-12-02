@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+data/raw/*.csv
+data/raw/*.db
+data/raw/*.json
+eval/output/*.png
+eval/output/*.csv
+.pytest_cache/
+
+# Python cache
+__pycache__/
+
+# Environment and secrets
+.env
+.env.*
+
+# Generated monitoring data
+data/raw/*.jsonl
+data/labeled/*.csv
+data/labeled/*.json
+data/labeled/*.jsonl
+
+# Generated evaluation results
+eval/output/
+
+__pycache__/
